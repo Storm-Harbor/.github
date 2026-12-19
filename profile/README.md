@@ -1,10 +1,12 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Storm-Harbor/.github/main/profile/assets/storm-harbor-banner-v2.svg" width="100%" alt="Storm Harbor — Recovery stops being a promise." />
+  <img src="https://raw.githubusercontent.com/Storm-Harbor/.github/master/profile/assets/storm-harbor-banner-v2.svg" width="100%" alt="Storm Harbor — Recovery stops being a promise." />
 </div>
 
 **Storm Harbor** is an independent, open-source recovery control plane for private projects and multicloud environments. Its goal is to turn versioned recovery intent into repeatable exercises, verified restores and auditable evidence.
 
-[Website](https://stormharbor.io/) · [Getting Started](https://storm-harbor.github.io/storm-harbor-control-plane/getting-started/) · [English documentation](https://storm-harbor.github.io/storm-harbor-control-plane/) · [Roadmap](https://storm-harbor.github.io/storm-harbor-control-plane/roadmap/) · [Development issues](https://github.com/Storm-Harbor/storm-harbor-control-plane/issues)
+[Website](https://stormharbor.io/) · [Harbor Lens demo](https://lens.stormharbor.io/) · [Getting Started](https://storm-harbor.github.io/storm-harbor-control-plane/getting-started/) · [English documentation](https://storm-harbor.github.io/storm-harbor-control-plane/) · [Roadmap](https://github.com/Storm-Harbor/storm-harbor-control-plane/issues/63) · [Development issues](https://github.com/Storm-Harbor/storm-harbor-control-plane/issues)
+
+For general questions, partnerships or sponsorship, email [hello@stormharbor.io](mailto:hello@stormharbor.io). To report a vulnerability, follow the [security policy](https://github.com/Storm-Harbor/.github/blob/master/SECURITY.md).
 
 ## Your infrastructure. Your choices.
 
@@ -38,7 +40,9 @@ Read the [YAML guide](https://storm-harbor.github.io/storm-harbor-control-plane/
 | Public website and English documentation | Published, with Getting Started, YAML examples, policies, journey and target guidance |
 | Go recovery contracts | Implemented in source: strict bounded YAML/schema validation, trusted-scope matching, logical secret references and target lifecycle checks; no external operations |
 | Safe simulations | Credential-free, GCP-shaped Node.js simulations; no cloud mutation |
-| GitHub App, CLI/executor and identity/vault adapters | Planned runtime integrations |
+| [Storm CLI v0.1.0-alpha.2](https://github.com/Storm-Harbor/storm-harbor-control-plane/releases/tag/v0.1.0-alpha.2) | Validate YAML and compare declared intent offline with `storm digest` |
+| [Harbor Lens](https://lens.stormharbor.io/) | Explore simulated journeys with synthetic data |
+| GitHub App, recovery executor and identity/vault adapters | Planned runtime integrations |
 | Production cloud recovery, continuous controllers and Kubernetes CRDs | Planned; support requires adapter-specific acceptance and isolated recovery evidence |
 
 Offline configuration validation does not authenticate a caller, authorize a cloud operation or prove a service can recover. Runtime consumers must adopt validated, published immutable contract versions. See the [contract repository and release availability](https://github.com/Storm-Harbor/storm-lib-recovery-contracts) and the [roadmap](https://storm-harbor.github.io/storm-harbor-control-plane/roadmap/).
@@ -47,13 +51,13 @@ Offline configuration validation does not authenticate a caller, authorize a clo
 
 | Repository | Responsibility |
 | --- | --- |
-| [storm-harbor-control-plane](https://github.com/Storm-Harbor/storm-harbor-control-plane) | English documentation, architecture, adoption guides, schemas and safe simulations |
+| [storm-harbor-control-plane](https://github.com/Storm-Harbor/storm-harbor-control-plane) | Go CLI, English documentation, adoption guides, schemas and safe simulations |
 | [storm-lib-recovery-contracts](https://github.com/Storm-Harbor/storm-lib-recovery-contracts) | Shared Go configuration contracts, strict YAML validation and safe typed errors |
 | [storm-harbor-app](https://github.com/Storm-Harbor/storm-harbor-app) | Static multilingual product website and transitional application scaffold |
 | [.github](https://github.com/Storm-Harbor/.github) | Organization profile, engineering guidance, contribution and security policies, and funding information |
 
-Start with the [contribution guide](https://github.com/Storm-Harbor/.github/blob/main/CONTRIBUTING.md), [maintainer roster](https://github.com/Storm-Harbor/.github/blob/main/MAINTAINERS.md) and [security policy](https://github.com/Storm-Harbor/.github/blob/main/SECURITY.md). Examples and contributions must use synthetic data and protect private repositories, knowledge and operational evidence.
+Start with the [contribution guide](https://github.com/Storm-Harbor/.github/blob/master/CONTRIBUTING.md) and [maintainer roster](https://github.com/Storm-Harbor/.github/blob/master/MAINTAINERS.md). Examples and contributions must use synthetic data and protect private repositories, knowledge and operational evidence.
 
 [Funding information](https://storm-harbor.github.io/storm-harbor-control-plane/community/sponsorship/) · [CNCF readiness](https://storm-harbor.github.io/storm-harbor-control-plane/community/cncf-readiness/)
 
-Open source under the [Apache License 2.0](https://github.com/Storm-Harbor/.github/blob/main/LICENSE).
+Open source under the [Apache License 2.0](https://github.com/Storm-Harbor/.github/blob/master/LICENSE).
